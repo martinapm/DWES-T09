@@ -77,7 +77,7 @@ tarea09/
 
 1. Clonar el repositorio:
 ```bash
-git clone https://github.com/martinapm/DWES-T09
+git clone https://github.com/martinapm/DWES-T09.git
 ```
 
 2. Copiar la carpeta dentro de `htdocs` (XAMPP).
